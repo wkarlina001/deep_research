@@ -1,0 +1,16 @@
+# Sensitive data
+.env
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Mac system files (if you are on a MacBook)
+.DS_Store
+
+# Large data/logs
+*.log
